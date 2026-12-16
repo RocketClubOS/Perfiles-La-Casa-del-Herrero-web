@@ -101,7 +101,7 @@ async function sendQuestion() {
         console.error("❌ Error en fetch:", error);
 
         loadingMessage.remove();
-        addMessage("El asistente está fuera de línea. Podés consultar directamente a la tienda por WhatsApp: https://wa.me/50238714314", "bot");
+        addMessage("El asistente está fuera de línea. Podés consultar directamente a la tienda por WhatsApp: https://wa.me/50238714134", "bot");
     }
 }
 
