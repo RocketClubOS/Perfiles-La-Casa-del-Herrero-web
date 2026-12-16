@@ -1,0 +1,173 @@
+/* Primary navigation shared by the storefront, articles and forms. */
+.herrero-header {
+  position: relative;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+  padding: 20px;
+  border-bottom: 1px solid rgb(255 255 255 / 8%);
+  background: #0b2e52;
+  color: white;
+  font: 400 16px/normal Montserrat, Arial, sans-serif;
+}
+
+.hero .herrero-header {
+  margin-bottom: 40px;
+  padding: 0 0 20px;
+  background: transparent;
+}
+
+.survey-body {
+  padding-top: 0;
+}
+
+.survey-body .herrero-header {
+  margin: 0 -15px 30px;
+}
+
+.herrero-header .herrero-name {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.herrero-header .herrero-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: 32px;
+  margin: 0;
+  padding: 12px 28px;
+  border: 1px solid rgb(255 255 255 / 10%);
+  border-radius: 50px;
+  background: rgb(0 0 0 / 35%);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgb(0 0 0 / 25%);
+}
+
+.herrero-links a {
+  position: relative;
+  color: white;
+  font: 600 18px/normal Montserrat, Arial, sans-serif;
+  text-decoration: none;
+}
+
+.herrero-links a:hover,
+.herrero-links a[aria-current] {
+  color: #f58220;
+}
+
+.herrero-links a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background: #f58220;
+}
+
+.herrero-links a:hover::after,
+.herrero-links a[aria-current]::after {
+  width: 100%;
+}
+
+.herrero-header .herrero-whatsapp {
+  display: inline-block;
+  padding: 16px 28px;
+  border-radius: 9px;
+  background: #f58220;
+  color: #000;
+  font: 800 18px/normal Montserrat, Arial, sans-serif;
+  text-decoration: none;
+}
+
+.herrero-header .herrero-toggle {
+  display: none;
+}
+
+.herrero-header :focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+@media (max-width: 1219px) {
+  .herrero-header {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 14px 16px;
+  }
+  .herrero-header .herrero-name {
+    flex: 1;
+    font-size: clamp(15px, 2.6vw, 22px);
+  }
+  .herrero-header .herrero-whatsapp,
+  .herrero-header .herrero-toggle {
+    box-sizing: border-box;
+    min-height: 44px;
+    padding: 0 12px;
+    align-content: center;
+    font-size: 15px;
+  }
+  .herrero-header[data-interactive] .herrero-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+    margin: 0;
+    border: 1px solid rgb(255 255 255 / 50%);
+    border-radius: 9px;
+    background: #102e48;
+    color: white;
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .herrero-header .herrero-links {
+    order: 1;
+    width: 100%;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+    gap: 2px;
+    padding: 8px;
+    border-radius: 12px;
+    background: #102e48;
+  }
+  .herrero-header[data-interactive] .herrero-links {
+    position: absolute;
+    inset: calc(100% + 2px) 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    max-height: 65vh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  .herrero-header[data-interactive] .herrero-toggle[aria-expanded="false"] + .herrero-links {
+    display: none;
+  }
+  .herrero-links a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    box-sizing: border-box;
+    padding: 0 14px;
+    border-radius: 6px;
+    font-size: 16px;
+  }
+  .herrero-links a[aria-current] {
+    background: rgb(255 255 255 / 8%);
+  }
+  .herrero-links a::after {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .survey-body .herrero-header {
+    margin: 0 -12px 18px;
+  }
+}
+

@@ -1,0 +1,54 @@
+/* Identidad visual renovada: Perfiles La Casa del Herrero */
+:root {
+  --brand-blue-light: #1E78D0;
+  --brand-blue: #0B4F9E;
+  --brand-orange: #F58220;
+  --brand-navy: #0B2E52;
+  --brand-surface: #F4F8FC;
+}
+
+body {
+  font-family: 'Montserrat', Arial, sans-serif;
+}
+
+button, a, .product-card, .card, .reward-card, .blog-card {
+  transition: transform .2s ease, box-shadow .2s ease, background-color .2s ease, color .2s ease;
+}
+
+button, .whatsapp-btn, .products-whatsapp, .cta-button, .btn {
+  border-radius: 9px;
+}
+
+.product-card, .card, .blog-card, .reward-card {
+  border-radius: 14px;
+  border-color: rgba(30, 120, 208, .18);
+}
+
+.product-card:hover, .card:hover, .blog-card:hover, .reward-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 28px rgba(11, 46, 82, .14);
+}
+
+.section-header h2, .products-page-title, .blog-title {
+  letter-spacing: -.02em;
+}
+
+.products-hero, .blog-hero {
+  background: linear-gradient(125deg, var(--brand-navy), var(--brand-blue-light));
+}
+
+.main-menu a.active::after, .products-menu a.active::after {
+  background: var(--brand-orange);
+}
+
+@media (max-width: 767px) {
+  .product-card, .card, .blog-card, .reward-card { border-radius: 11px; }
+}
+
+
+:where(.site-title){
+  font-size:clamp(1.15rem,2vw,1.65rem);
+  font-weight:800;
+  letter-spacing:.02em;
+  color:var(--brand-blue, #1E78D0);
+}

@@ -1,0 +1,252 @@
+/* Shop entrance and product discovery */
+.hero, .storefront-mobile {
+  background: linear-gradient(90deg, rgb(6 27 48 / 94%), rgb(6 27 48 / 77%) 37%, rgb(6 27 48 / 12%) 80%), url('images/background-la-casa-del-herrero.jpg') center / cover;
+  min-height: auto;
+}
+.storefront-intro {
+  max-width: 1440px;
+  margin: auto;
+  padding: clamp(36px, 5vw, 88px) clamp(8px, 4vw, 60px) clamp(52px, 7vw, 110px);
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: clamp(24px, 5vw, 80px);
+  color: white;
+}
+.storefront-copy h1 {
+  font: 400 clamp(50px, 5.4vw, 88px)/1 'Bebas Neue', Impact, sans-serif;
+  max-width: 13ch;
+  margin: 0;
+}
+.storefront-copy strong { display: block; color: #ffa355; font-weight: inherit; }
+.storefront-copy p { margin: 20px 0 26px; max-width: 42ch; font-size: clamp(16px, 1.45vw, 21px); line-height: 1.5; }
+.storefront-actions { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.storefront-actions a, a.map-btn { display: inline-flex; align-items: center; min-height: 48px; padding: 12px 18px; border-radius: 9px; text-decoration: none; font-weight: 700; }
+.quote-link { background: #ff902e; color: #132535; }
+.browse-link { background: #102e48; color: white; border: 1px solid #95aec3; gap: 10px; }
+.storefront-mark { justify-self: start; width: min(100%, 380px); padding: clamp(10px, 2vw, 24px); background: white; border-radius: 14px; }
+.storefront-mark img { display: block; width: 100%; height: auto; }
+a.map-btn { background: white; color: #103c65; }
+.legal-footer .assistant-link { width: auto; margin: 0 10px; background: transparent; color: inherit; font: inherit; border: 0; text-decoration: underline; cursor: pointer; }
+.products-body .products-hero { padding: clamp(36px, 6vw, 74px) 20px; }
+.product-search { max-width: 620px; margin: 0 auto 28px; }
+.product-search label { display: block; margin-bottom: 8px; color: white; font-weight: 700; }
+.product-search input { width: 100%; padding: 13px 16px; border: 1px solid #98b0c6; border-radius: 8px; font: inherit; background: white; color: #102e48; }
+.product-search p { margin: 8px 0 0; color: white; }
+.product-card[hidden] { display: none; }
+.products-body .product-card > a { display: block; height: 100%; color: inherit; text-decoration: none; }
+.product-inquiry { display: inline-block; margin-top: 12px; color: #104c88; font-weight: 700; background: white; border-radius: 6px; padding: 7px 10px; }
+.storefront-actions a:focus-visible, .products-body .product-card:focus-within { outline: 3px solid #ff9b48; outline-offset: 3px; }
+@media (max-width: 768px) {
+  .storefront-intro { grid-template-columns: 1fr; gap: 22px; padding: 30px 20px 36px; }
+  .storefront-mark { grid-row: 1; width: 156px; padding: 7px; border-radius: 8px; }
+  .storefront-copy h1 { font-size: clamp(42px, 10vw, 64px); }
+  .storefront-mobile { background-image: linear-gradient(90deg, rgb(6 27 48 / 95%), rgb(6 27 48 / 68%)), url('images/background-la-casa-del-herrero.jpg'); }
+  .mobile-page { padding-bottom: 0; }
+}
+
+
+/* Product categories on both home layouts */
+.home-materials {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr));
+  gap: 20px;
+}
+.home-material {
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #123c62;
+  color: white;
+}
+.home-material > a {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+.home-material:focus-within { outline: 3px solid #ff982f; outline-offset: 3px; }
+.home-material img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+  background: #fff;
+}
+.home-material a > div { flex: 1; display: flex; flex-direction: column; align-items: start; padding: 16px; }
+.home-material h3 { font-size: clamp(16px, 1.4vw, 21px); line-height: 1.15; }
+.home-material p { color: #d8e5f2; margin: 6px 0 12px; font-size: 14px; }
+.home-material .product-inquiry { margin-top: auto; font-size: 13px; }
+@media (max-width: 600px) {
+  .home-materials { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .home-material a > div { padding: 10px; }
+  .home-material .product-inquiry { font-size: 12px; padding: 6px; }
+}
+
+
+/* Show each complete campaign, including the contact strip. */
+.location-gallery-item.gallery-ad {
+  flex-basis: min(78vw, 370px);
+  aspect-ratio: 4 / 5;
+  align-self: center;
+  background: #092846;
+}
+.location-gallery-item.gallery-ad img {
+  object-fit: contain;
+  transform: none;
+}
+.gallery-ad::after, .gallery-ad > span { display: none; }
+.location-gallery-track { align-items: center; }
+
+.shop-details {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr 1.12fr;
+  max-width: 1320px;
+  margin: clamp(24px, 4vw, 56px) auto;
+  padding: 0 18px;
+  gap: 14px;
+}
+.shop-details article {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(18px, 2vw, 30px);
+  border-radius: 16px;
+  background: #fff;
+  color: #183858;
+}
+.shop-details h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 14px;
+  font: 700 clamp(19px, 1.55vw, 23px)/1.2 Montserrat, Arial, sans-serif;
+  letter-spacing: -.03em;
+}
+.shop-clock {
+  width: 23px;
+  height: 23px;
+  flex: none;
+  border: 2px solid #105ca5;
+  border-radius: 50%;
+  position: relative;
+}
+.shop-clock::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 8px;
+  width: 6px;
+  height: 7px;
+  border: solid #ed710a;
+  border-width: 0 0 2px 2px;
+}
+.shop-details dl, .shop-details ul { display: grid; flex: 1; }
+.shop-details dl div, .shop-details li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 46px;
+  font-size: 14px;
+  color: #405b74;
+}
+.shop-details dl div + div, .shop-details li + li { border-top: 1px solid #dfe8f1; }
+.shop-details dl div { justify-content: space-between; flex-wrap: wrap; padding: 8px 0; }
+.shop-details dd, .shop-details strong { color: #11375c; font-weight: 700; }
+.shop-details dd { font-variant-numeric: tabular-nums; }
+.shop-details li img { width: 50px; height: 38px; object-fit: contain; border-radius: 5px; }
+.shop-details strong { margin-right: auto; }
+.shop-details .project-quote {
+  align-items: flex-start;
+  justify-content: center;
+  background: linear-gradient(100deg, #073663 5%, rgb(5 49 91 / 91%) 54%, rgb(6 45 84 / 72%)), url('images/producto-perfiles-catalogo.jpg') center / cover;
+  color: #fff;
+}
+.project-quote p { font-size: 15px; line-height: 1.55; margin: 0 0 20px; max-width: 44ch; }
+.project-quote a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 16px;
+  border-radius: 8px;
+  background: #ff932f;
+  color: #092846;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.project-quote a:hover { background: #ffb05e; }
+.project-quote a:focus-visible { outline: 3px solid white; outline-offset: 3px; }
+@media (max-width: 1040px) {
+  .shop-details { grid-template-columns: 1fr 1fr; }
+  .shop-details .project-quote { grid-column: 1 / -1; }
+  .project-quote p { max-width: 62ch; }
+}
+@media (max-width: 680px) {
+  .shop-details { grid-template-columns: 1fr; }
+  .shop-details dl div { font-size: 13px; }
+}
+
+.shop-details .ag-banner {
+  grid-column: 1 / -1;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 16px;
+  background: #073e80;
+  color: white;
+}
+.ag-banner::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 0 33%;
+  background: url("images/producto-perfiles-catalogo.jpg") center 52% / cover;
+}
+.ag-banner::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 52% 0 -20%;
+  transform: skewX(-15deg);
+  background: linear-gradient(110deg, #021f46, #0754a3);
+  border-right: 9px solid #ff8725;
+}
+.ag-brand {
+  padding: clamp(24px, 3vw, 44px) 5%;
+}
+.ag-brand .ag-logo {
+  display: block;
+  width: clamp(138px, 17vw, 224px);
+  max-width: 100%;
+  height: auto;
+}
+.ag-brand h2 {
+  display: block;
+  text-transform: uppercase;
+  margin: 16px 0 22px;
+  font-size: clamp(20px, 2.4vw, 34px);
+}
+.ag-brand a {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  background: #ff932f;
+  color: #062747;
+  border-radius: 8px;
+  font-weight: 700;
+  padding: 14px 18px;
+}
+.ag-brand a:hover { background: #ffb05e; }
+.ag-brand a:focus-visible { outline: 3px solid white; outline-offset: 3px; }
+@media (max-width: 740px) {
+  .ag-banner::before { inset: 0; background-position: center; }
+  .ag-banner::after {
+    inset: 0;
+    transform: none;
+    background: linear-gradient(90deg, #042655 0%, rgb(4 39 85 / 89%) 40%, transparent 100%);
+    border: none;
+  }
+  .ag-brand h2 { font-size: clamp(18px, 5vw, 24px); }
+  .ag-brand a { font-size: 14px; text-decoration: none; }
+}

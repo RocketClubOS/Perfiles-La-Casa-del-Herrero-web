@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Únete al equipo | Perfiles La Casa del Herrero</title>
+  <meta name="description" content="Conoce oportunidades de trabajo en Perfiles La Casa del Herrero y envía tu solicitud para formar parte de nuestro equipo.">
+  <link rel="stylesheet" href="products.css">
+  <link rel="stylesheet" href="careers.css">
+    <link rel="stylesheet" href="brand-refresh.css">
+
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&amp;display=swap">
+    <link rel="stylesheet" href="site-nav.css">
+    <script defer src="js/site-nav.js"></script>
+<script defer src="js/contact-help.js"></script>
+</head>
+<body class="careers-body">
+  
+<header class="herrero-header">
+  <span class="herrero-name">LA CASA DEL HERRERO</span>
+  <button class="herrero-toggle" type="button" aria-controls="herrero-links" aria-expanded="false">Menú</button>
+  <nav class="herrero-links" id="herrero-links" aria-label="Navegación principal">
+    <a href="index.html">Inicio</a>
+    <a href="productos.html">Productos</a>
+    <a href="blog/blog.html">Blog</a>
+    <a href="encuesta.html">Encuesta</a>
+    <a href="rewards.html">Recompensas</a>
+    <a href="unete-al-equipo.html" aria-current="page">Empleo</a>
+  </nav>
+  <a class="herrero-whatsapp" href="https://wa.me/50238714314">WhatsApp</a>
+</header>
+
+  <main>
+    <section class="careers-hero"><p class="eyebrow">Oportunidades en La Esperanza</p><h1>Únete al <span>equipo</span></h1><p>Buscamos personas responsables, comprometidas y con deseos de aprender para crecer junto a Perfiles La Casa del Herrero.</p><a class="button" href="#application">Quiero aplicar</a></section>
+    <section class="intro" aria-labelledby="job-info">
+      <div><p class="eyebrow">Trabajar en La Esperanza</p><h2 id="job-info">Antes de postularte</h2></div>
+      <p>Conoce el horario del equipo y cómo atendemos a quienes llegan a comprar perfiles, tubos y láminas.</p>
+    </section>
+    <section class="profile" aria-labelledby="job-info">
+      <article>
+        <h3>Horario de trabajo</h3>
+        <dl class="work-hours">
+          <dt>Lunes a viernes</dt><dd>8:00 a. m. a 5:00 p. m.</dd>
+          <dt>Sábado</dt><dd>8:00 a. m. a 1:00 p. m.</dd>
+          <dt>Domingo</dt><dd>Cerrado</dd>
+        </dl>
+      </article>
+      <article>
+        <h3>Requisitos</h3>
+        <ul>
+          <li>Disponibilidad para el horario indicado.</li>
+          <li>Puntualidad y trato respetuoso con clientes y compañeros.</li>
+          <li>Disposición para aprender las medidas, calibres y usos de los productos.</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Responsabilidades de atención al cliente</h3>
+        <ul>
+          <li>Escuchar al cliente y confirmar qué material, medida y cantidad necesita.</li>
+          <li>Verificar precios y existencias antes de ofrecer un producto.</li>
+          <li>Dar seguimiento a las consultas y pedir apoyo al equipo cuando una duda lo requiera.</li>
+        </ul>
+      </article>
+    </section>
+    <section class="application" id="application"><div class="application-copy"><p class="eyebrow">Postúlate</p><h2>Cuéntanos sobre ti</h2><p>No necesitas esperar a que aparezca una vacante. Conservaremos tu información para oportunidades que coincidan con tu perfil.</p></div>
+      <form id="applicationForm" enctype="multipart/form-data" novalidate>
+        <label>Nombre completo<input name="full_name" required maxlength="120" autocomplete="name"></label><div class="two-columns">
+        <label>Teléfono<input name="phone" required maxlength="30" autocomplete="tel"></label>
+        <label>Correo electrónico<input name="email" type="email" required maxlength="254" autocomplete="email"></label></div><div class="two-columns">
+        <label>Puesto de interés<input name="position" required maxlength="120"></label>
+        <label>Ubicación<input name="location" maxlength="100" placeholder="Municipio o zona"></label></div>
+        <label>Disponibilidad<select name="availability"><option value="">Selecciona una opción</option><option>Tiempo completo</option><option>Medio tiempo</option><option>Por turnos</option><option>Flexible</option></select></label>
+        <label>¿Cuál es tu expectativa salarial mensual?
+          <select name="salary_expectation" required>
+            <option value="">Selecciona un monto</option>
+            <option>Q2,500</option>
+            <option>Q3,000</option>
+            <option>Q3,500</option>
+            <option>Q4,500</option>
+          </select>
+        </label>
+        <label>Currículum o CV (opcional, PDF, DOC o DOCX; máximo 5 MB)
+          <input name="resume" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" data-max-size="5242880">
+        </label>
+        <label>Experiencia<textarea name="experience" maxlength="2000" rows="4" placeholder="Cuéntanos brevemente sobre tu experiencia."></textarea></label>
+        <label>Mensaje<textarea name="message" maxlength="2000" rows="4"></textarea></label>
+        <label class="consent"><input name="privacy_accepted" type="checkbox" required> Acepto que Perfiles La Casa del Herrero use mis datos para evaluar mi solicitud de empleo y contactarme sobre oportunidades laborales.</label><button class="button" type="submit">Enviar mi solicitud</button><p class="form-status" id="formStatus" role="status" aria-live="polite"></p></form>
+    </section>
+  </main>
+  <footer><p>© Perfiles La Casa del Herrero · <a href="index.html">Volver al inicio</a></p></footer>
+  <script src="careers.js?v=2"></script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

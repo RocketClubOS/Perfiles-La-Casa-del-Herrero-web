@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Club La Casa del Herrero de Perfiles La Casa del Herrero. Afiliate gratis, consultá tu saldo disponible y disfrutá beneficios exclusivos.">
+    <title>Club La Casa del Herrero | Perfiles La Casa del Herrero</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="rewards.css">
+
+    <link rel="stylesheet" href="brand-refresh.css">
+
+
+    <link rel="stylesheet" href="site-nav.css">
+    <script defer src="js/site-nav.js"></script>
+<script defer src="js/contact-help.js"></script>
+</head>
+
+<body>
+    
+    <header class="herrero-header">
+      <span class="herrero-name">LA CASA DEL HERRERO</span>
+      <button class="herrero-toggle" type="button" aria-controls="herrero-links" aria-expanded="false">Menú</button>
+      <nav class="herrero-links" id="herrero-links" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="blog/blog.html">Blog</a>
+        <a href="encuesta.html">Encuesta</a>
+        <a href="rewards.html" aria-current="page">Recompensas</a>
+        <a href="unete-al-equipo.html">Empleo</a>
+      </nav>
+      <a class="herrero-whatsapp" href="https://wa.me/50238714314">WhatsApp</a>
+    </header>
+
+
+    <main>
+        <div class="hero-layout">
+            <section class="hero-section">
+                <div class="hero-copy">
+                    <p class="hero-kicker"><span aria-hidden="true"></span> Club La Casa del Herrero · Programa de beneficios</p>
+                    <h1 class="rewards-page-title">Tus compras <span>ahora te dan más</span></h1>
+                    <p class="hero-text">
+                        Afiliate gratis, recibí <strong>Q5 de bienvenida</strong> y acumulá saldo para ahorrar en tus próximas compras.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="primary-button" href="#afiliacion">Afiliarme y recibir Q5</a>
+                        <a class="secondary-button" href="#saldoForm">Consultar mi saldo</a>
+                    </div>
+                    <ul class="hero-trust" aria-label="Beneficios de Club La Casa del Herrero">
+                        <li><span aria-hidden="true">✓</span> Afiliación gratuita</li>
+                        <li><span aria-hidden="true">✓</span> Beneficios por compra</li>
+                        <li><span aria-hidden="true">✓</span> Consulta por WhatsApp</li>
+                    </ul>
+                </div>
+            </section>
+
+            <aside class="saldo-card" id="saldoCard" aria-label="Ejemplo de saldo acumulado" aria-live="polite">
+                <div class="saldo-card__glow" aria-hidden="true"></div>
+                <div class="saldo-card__topline">
+                    <span id="saldoCardLabel">Ejemplo de saldo acumulado</span>
+                    <span class="saldo-card__badge">CLUB LA CASA DEL HERRERO</span>
+                </div>
+                <strong id="saldoCardAmount">Q125.00</strong>
+                <p id="saldoCardMessage">Comprá, acumulá y usalo como descuento</p>
+                <div class="saldo-card__footer" aria-hidden="true">
+                    <span class="saldo-card__chip"><i></i><i></i><i></i></span>
+                    <span><i class="saldo-card__status"></i> Beneficio activo</span>
+                </div>
+            </aside>
+        </div>
+
+        <section class="forms-grid" id="afiliacion">
+            <form class="panel-form" id="clubForm">
+                <div class="section-heading">
+                    <p>Afiliación gratuita</p>
+                    <h2>Creá tu cuenta con WhatsApp</h2>
+                </div>
+
+                <label>
+                    Nombre completo
+                    <input name="nombre" type="text" autocomplete="name" required>
+                </label>
+
+                <label>
+                    WhatsApp
+                    <input name="telefono" type="tel" autocomplete="tel" inputmode="tel" required>
+                </label>
+
+                <label>
+                    Correo electronico
+                    <input name="email" type="email" autocomplete="email">
+                </label>
+
+                <label>
+                    Ciudad
+                    <input name="ciudad" type="text" value="Quetzaltenango" required>
+                </label>
+
+                <label>
+                    Tipo de cliente
+                    <select name="tipo_cliente" required>
+                        <option value="">Seleccioná una opción</option>
+                        <option>Particular</option>
+                        <option>Herrero</option>
+                        <option>Constructor</option>
+                        <option>Hogar</option>
+                        <option>Empresa</option>
+                        <option>Ferretería</option>
+                    </select>
+                </label>
+
+                <label>
+                    Creá tu PIN de 4 números (lo vas a usar para ver tu saldo)
+                    <input name="pin" type="password" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" minlength="4" autocomplete="new-password" title="4 números" required>
+                </label>
+
+                <button type="submit">Afiliarme Gratis</button>
+                <div class="form-message" id="clubSuccess" aria-live="polite"></div>
+            </form>
+
+            <section class="welcome-panel is-hidden" id="welcomePanel" aria-live="polite">
+                <div class="section-heading">
+                    <p>Cuenta creada</p>
+                    <h2>Bienvenido al Club La Casa del Herrero</h2>
+                </div>
+
+                <dl class="welcome-data">
+                    <div>
+                        <dt>Nombre del cliente</dt>
+                        <dd id="welcomeName">-</dd>
+                    </div>
+                    <div>
+                        <dt>WhatsApp</dt>
+                        <dd id="welcomePhone">-</dd>
+                    </div>
+                    <div>
+                        <dt>Tipo de cliente</dt>
+                        <dd id="welcomeType">-</dd>
+                    </div>
+                    <div>
+                        <dt>Ciudad</dt>
+                        <dd id="welcomeCity">-</dd>
+                    </div>
+                </dl>
+
+                <div class="welcome-balance">
+                    <span>Tu Saldo Disponible:</span>
+                    <strong id="welcomeBalance">Q5.00</strong>
+                    <p>Te regalamos Q5.00 de bienvenida para empezar a ahorrar en tus próximas compras.</p>
+                </div>
+
+                <button class="welcome-button" id="viewBalanceButton" type="button">Ver mi saldo</button>
+            </section>
+
+            <form class="panel-form balance-panel" id="saldoForm">
+                <div class="section-heading">
+                    <p>Consulta rápida</p>
+                    <h2>Tu Saldo Disponible</h2>
+                </div>
+
+                <label>
+                    WhatsApp
+                    <input name="telefono" type="tel" autocomplete="tel" inputmode="tel" required>
+                </label>
+
+                <label>
+                    Tu PIN de 4 números
+                    <input name="pin" type="password" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" minlength="4" autocomplete="current-password" title="4 números" required>
+                </label>
+
+                <button type="submit">Consultar Saldo</button>
+                <p class="pin-help">¿No tenés PIN o se bloqueó? Pasá por la tienda y lo creamos.</p>
+                <div class="saldo-result" id="saldoResult" aria-live="polite"></div>
+            </form>
+        </section>
+
+        <section class="benefits-section" id="beneficios">
+            <div class="section-heading centered">
+                <p>Beneficios de Afiliarte</p>
+                <h2>Más valor en cada visita</h2>
+            </div>
+
+            <div class="benefits-grid">
+                <article>
+                    <span>Q</span>
+                    <h3>Saldo acumulado en cada compra</h3>
+                    <p>Acumulá saldo y usalo como descuento en tus próximas visitas.</p>
+                </article>
+                <article>
+                    <span>%</span>
+                    <h3>Promociones exclusivas</h3>
+                    <p>Recibí ofertas especiales para miembros del Club La Casa del Herrero antes que todos.</p>
+                </article>
+                <article>
+                    <span>+</span>
+                    <h3>Ahorro en tus proyectos</h3>
+                    <p>Comprá lámina, tubo, costanera y materiales para construcción mientras acumulás beneficios.</p>
+                </article>
+                <article>
+                    <span>WA</span>
+                    <h3>Atención preferencial por WhatsApp</h3>
+                    <p>Recibí información de productos, ofertas y beneficios directamente en tu teléfono.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="value-strip" aria-label="Ejemplo informativo de saldo acumulado">
+            <div>
+                <p class="eyebrow">Ahorro Acumulado</p>
+                <h2>Tu compra ahora vale más</h2>
+                <p>Cada vez que comprás en Perfiles La Casa del Herrero, acumulás saldo disponible para ahorrar en futuras compras.</p>
+            </div>
+            <strong>Compra Q1,000 → Recibís Q10 de saldo acumulado</strong>
+        </section>
+
+        <section class="steps-section" id="como-funciona">
+            <div class="section-heading centered">
+                <p>Cómo funciona</p>
+                <h2>Simple para comprar mejor</h2>
+            </div>
+
+            <div class="steps-grid">
+                <article>
+                    <span>1</span>
+                    <h3>Comprás</h3>
+                    <p>Comprá tus materiales normalmente en Perfiles La Casa del Herrero.</p>
+                </article>
+                <article>
+                    <span>2</span>
+                    <h3>Acumulás saldo</h3>
+                    <p>Tu compra suma saldo disponible en tu cuenta Club La Casa del Herrero.</p>
+                </article>
+                <article>
+                    <span>3</span>
+                    <h3>Ahorrás en futuras compras</h3>
+                    <p>Usá tu saldo acumulado como descuento cuando regresés.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="bobby-section">
+            <div>
+                <p class="eyebrow">Bobby</p>
+                <h2>Preguntale a Bobby por productos, promociones y saldo disponible</h2>
+                <p>Te ayudamos con medidas, disponibilidad, ofertas y dudas sobre Club La Casa del Herrero.</p>
+            </div>
+            <a class="primary-button" href="https://wa.me/50238714314" target="_blank" rel="noopener noreferrer">
+                Hablar con Bobby
+            </a>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contacto">
+        <div>
+            <a class="brand" href="index.html">
+                <span>Perfiles La Casa del Herrero</span>
+                <strong>La Esperanza</strong>
+            </a>
+            <p>Material confiable, precios competitivos y stock inmediato.</p>
+        </div>
+
+        <address>
+            5a Avenida, Zona 2, La Esperanza<br>Quetzaltenango 09023, Guatemala<br>
+            Quetzaltenango, Guatemala<br>
+            Referencia: A unas cuadras de la Marimba.
+        </address>
+
+        <a href="https://wa.me/50238714314" target="_blank" rel="noopener noreferrer">
+            WhatsApp +502 3871 4134
+        </a>
+        <p><a href="privacy.html">Privacidad</a> · <a href="terms.html">Términos</a> · <a href="data-deletion.html">Eliminar datos</a> · <a href="contact.html">Contacto</a></p>
+    </footer>
+
+    <script>
+        const API_BASE_URL = (["localhost", "127.0.0.1"].includes(location.hostname) ? "http://" + location.hostname + ":5178" : "https://perfiles-la-casa-del-herrero-backend.onrender.com");
+        const clubForm = document.querySelector("#clubForm");
+        const saldoForm = document.querySelector("#saldoForm");
+        const clubMessage = document.querySelector("#clubSuccess");
+        const saldoResult = document.querySelector("#saldoResult");
+        const saldoCard = document.querySelector("#saldoCard");
+        const saldoCardLabel = document.querySelector("#saldoCardLabel");
+        const saldoCardAmount = document.querySelector("#saldoCardAmount");
+        const saldoCardMessage = document.querySelector("#saldoCardMessage");
+        const welcomePanel = document.querySelector("#welcomePanel");
+        const welcomeName = document.querySelector("#welcomeName");
+        const welcomePhone = document.querySelector("#welcomePhone");
+        const welcomeType = document.querySelector("#welcomeType");
+        const welcomeCity = document.querySelector("#welcomeCity");
+        const welcomeBalance = document.querySelector("#welcomeBalance");
+
+        function setMessage(element, message, isError = false) {
+            if (!element) return;
+
+            element.textContent = message;
+            element.classList.toggle("is-error", isError);
+        }
+
+        function formatCurrency(value) {
+            const amount = Number(value || 0);
+            return `Q${amount.toFixed(2)}`;
+        }
+
+        async function parseJsonResponse(response) {
+            const data = await response.json();
+
+            if (!response.ok || data.ok === false) {
+                throw new Error(data.error || data.message || "No se pudo completar la solicitud.");
+            }
+
+            return data;
+        }
+
+        if (clubForm) {
+            clubForm.addEventListener("submit", async (event) => {
+                event.preventDefault();
+
+                if (!clubForm.checkValidity()) {
+                    clubForm.reportValidity();
+                    return;
+                }
+
+                const formData = new FormData(clubForm);
+                const payload = {
+                    nombre: formData.get("nombre") || "",
+                    telefono: formData.get("telefono") || "",
+                    email: formData.get("email") || "",
+                    ciudad: formData.get("ciudad") || "",
+                    tipo_cliente: formData.get("tipo_cliente") || "",
+                    pin: formData.get("pin") || "",
+                    source: "rewards.html",
+                };
+
+                try {
+                    setMessage(clubMessage, "Guardando afiliacion...");
+
+                    const data = await parseJsonResponse(await fetch(`${API_BASE_URL}/api/rewards/enroll`, {
+                        method: "POST",
+                        headers: {
+                            "Content-Type": "application/json",
+                        },
+                        body: JSON.stringify(payload),
+                    }));
+
+                    if (!data.welcome_points_added) {
+                        setMessage(
+                            clubMessage,
+                            data.message || "El cliente ya estaba registrado."
+                        );
+                        return;
+                    }
+
+                    clubForm.querySelector('input[name="pin"]').value = "";
+                    setMessage(clubMessage, data.message);
+
+                    if (welcomePanel) {
+                        welcomePanel.classList.remove("is-hidden");
+                    }
+
+                    if (welcomeName) welcomeName.textContent = payload.nombre || "-";
+                    if (welcomePhone) welcomePhone.textContent = payload.telefono || "-";
+                    if (welcomeType) welcomeType.textContent = payload.tipo_cliente || "-";
+                    if (welcomeCity) welcomeCity.textContent = payload.ciudad || "-";
+                    if (welcomeBalance) {
+                        welcomeBalance.textContent = `${data.welcome_points} puntos`;
+                    }
+
+                    clubForm.reset();
+                } catch (error) {
+                    showContactHelp(clubMessage, "No se confirmó la afiliación.", error);
+                }
+            });
+        }
+
+        if (saldoForm) {
+            saldoForm.addEventListener("submit", async (event) => {
+                event.preventDefault();
+
+                if (!saldoForm.checkValidity()) {
+                    saldoForm.reportValidity();
+                    return;
+                }
+
+                const formData = new FormData(saldoForm);
+                const telefono = String(formData.get("telefono") || "").trim();
+                const pin = String(formData.get("pin") || "").trim();
+                const submitButton = saldoForm.querySelector('button[type="submit"]');
+
+                if (!telefono) {
+                    setMessage(saldoResult, "El numero de telefono es obligatorio.", true);
+                    return;
+                }
+
+                const previousCard = {
+                    label: saldoCardLabel?.textContent || "Ejemplo de saldo acumulado",
+                    amount: saldoCardAmount?.textContent || "Q125.00",
+                    message: saldoCardMessage?.textContent || "Comprá, acumulá y usalo como descuento",
+                    ariaLabel: saldoCard?.getAttribute("aria-label") || "Ejemplo de saldo acumulado",
+                    className: saldoCard?.className || "saldo-card",
+                };
+
+                try {
+                    setMessage(saldoResult, "Consultando saldo...");
+                    if (submitButton) submitButton.disabled = true;
+                    if (saldoCard) {
+                        saldoCard.classList.add("is-loading");
+                        saldoCard.setAttribute("aria-busy", "true");
+                        saldoCard.setAttribute("aria-label", "Consultando saldo");
+                    }
+                    if (saldoCardLabel) saldoCardLabel.textContent = "Consultando tu saldo";
+                    if (saldoCardAmount) saldoCardAmount.textContent = "—";
+                    if (saldoCardMessage) saldoCardMessage.textContent = "Un momento, por favor...";
+
+                    const data = await parseJsonResponse(await fetch(
+                        `${API_BASE_URL}/api/rewards/balance`,
+                        {
+                            method: "POST",
+                            headers: {"Content-Type": "application/json"},
+                            body: JSON.stringify({telefono, pin}),
+                        }
+                    ));
+                    const balance = Number(data.saldo || 0);
+
+                    if (saldoCard) {
+                        saldoCard.classList.remove("is-loading");
+                        saldoCard.classList.add("is-personal");
+                        saldoCard.setAttribute("aria-label", "Tu saldo disponible");
+                    }
+                    if (saldoCardLabel) saldoCardLabel.textContent = "Tu saldo disponible";
+                    if (saldoCardAmount) saldoCardAmount.textContent = formatCurrency(balance);
+                    if (saldoCardMessage) {
+                        saldoCardMessage.textContent = balance === 0
+                            ? "Realizá tu próxima compra y empezá a acumular"
+                            : "Disponible para descuento en futuras compras";
+                    }
+
+                    setMessage(saldoResult, "Saldo actualizado correctamente.");
+                    saldoCard?.scrollIntoView({behavior: "smooth", block: "center"});
+                } catch (error) {
+                    if (saldoCard) {
+                        saldoCard.className = previousCard.className;
+                        saldoCard.setAttribute("aria-label", previousCard.ariaLabel);
+                    }
+                    if (saldoCardLabel) saldoCardLabel.textContent = previousCard.label;
+                    if (saldoCardAmount) saldoCardAmount.textContent = previousCard.amount;
+                    if (saldoCardMessage) saldoCardMessage.textContent = previousCard.message;
+                    showContactHelp(saldoResult, "No pudimos consultar tu saldo.", error);
+                } finally {
+                    saldoCard?.removeAttribute("aria-busy");
+                    const pinInput = saldoForm.querySelector('input[name="pin"]');
+                    if (pinInput) pinInput.value = "";
+                    if (submitButton) submitButton.disabled = false;
+                }
+            });
+        }
+
+    </script>
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
